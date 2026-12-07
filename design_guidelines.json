@@ -1,0 +1,270 @@
+{
+  "project_name": "El Krustaceo Kaskarudo - Landing Page",
+  "archetype": "THE PERFORMANCE PRO & LATE-NIGHT NOIR GOURMET",
+  "theme": "dark",
+  "target_audience": "Locals and night-owls in Huauchinango, Puebla (Zacamila neighborhood), families, friends and drivers looking for hot, juicy artisan burgers until 12:00 AM",
+  "emotional_tone": "Addictive, appetite-inducing, warm grill heat, night-street authenticity, trustworthy 5.0 Google stars prestige",
+  "color_palette": {
+    "background_base": "#0B0C10",
+    "background_surface": "#13151B",
+    "background_card": "#181B23",
+    "background_elevated": "#212530",
+    "mustard_gold": "#F59E0B",
+    "mustard_gold_hover": "#D97706",
+    "vibrant_red": "#E11D48",
+    "vibrant_red_glow": "rgba(225, 29, 72, 0.35)",
+    "flame_orange": "#F97316",
+    "whatsapp_green": "#25D366",
+    "whatsapp_green_hover": "#1EBE5D",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#E2E8F0",
+    "text_muted": "#94A3B8",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_highlight": "rgba(245, 158, 11, 0.3)",
+    "gold_gradient": "linear-gradient(135deg, #F59E0B 0%, #D97706 100%)",
+    "red_gradient": "linear-gradient(135deg, #E11D48 0%, #BE123C 100%)"
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk, Anton, Syne, sans-serif",
+    "body_font": "Inter, DM Sans, system-ui, sans-serif",
+    "accent_font": "JetBrains Mono, monospace",
+    "scale": {
+      "hero_title": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]",
+      "section_title": "text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight",
+      "card_title": "text-xl sm:text-2xl font-bold",
+      "eyebrow": "text-xs sm:text-sm font-bold tracking-[0.2em] uppercase",
+      "body": "text-base sm:text-lg text-slate-300 leading-relaxed",
+      "badge": "text-xs font-semibold tracking-wider"
+    }
+  },
+  "image_urls": {
+    "hero_burger": {
+      "url": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxqdWljeSUyMGJ1cmdlciUyMGZyaWVzfGVufDB8fHx8MTc5NjYxMDA4NXww&ixlib=rb-4.1.0&q=85",
+      "category": "hero",
+      "description": "Close-up of sizzling juicy artisan burger with melted cheese and fresh fries on grill tray"
+    },
+    "menu_burger_1": {
+      "url": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxqdWljeSUyMGJ1cmdlciUyMGZyaWVzfGVufDB8fHx8MTc5NjYxMDA4NXww&ixlib=rb-4.1.0&q=85",
+      "category": "menu",
+      "description": "Star Burger 'La Krustacea Especial' with double beef, cheddar drip and artisan brioche"
+    },
+    "menu_burger_2": {
+      "url": "https://images.unsplash.com/photo-1759646827526-60a326eacf19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxnb3VybWV0JTIwYnVyZ2VyJTIwZ3JpbGx8ZW58MHx8fHwxNzk2NjEwMDg1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "menu",
+      "description": "Gourmet Monster 'Para Valientes' stacked with bacon, grilled onions and chipotle glaze"
+    },
+    "menu_burger_3": {
+      "url": "https://images.unsplash.com/photo-1524121963016-6d7476758c04?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwYnVyZ2VyJTIwZ3JpbGx8ZW58MHx8fHwxNzk2NjEwMDg1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "menu",
+      "description": "Burger 'La Clásica de Zacamila' with signature house seasoning and crispy edges"
+    },
+    "french_fries": {
+      "url": "https://images.unsplash.com/photo-1598679253544-2c97992403ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxqdWljeSUyMGJ1cmdlciUyMGZyaWVzfGVufDB8fHx8MTc5NjYxMDA4NXww&ixlib=rb-4.1.0&q=85",
+      "category": "sides",
+      "description": "Golden seasoned crispy french fries with dipping sauce"
+    },
+    "night_facade_grill": {
+      "url": "https://images.unsplash.com/photo-1564019709518-6182bdabe251?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxidXJnZXIlMjByZXN0YXVyYW50JTIwbmlnaHR8ZW58MHx8fHwxNzk2NjEwMDg1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "story_section",
+      "description": "Warm glowing night grill burger joint facade with amber lighting and cozy evening atmosphere"
+    }
+  },
+  "sections_and_components": {
+    "1_sticky_navbar": {
+      "component": "Navbar.js",
+      "style": "sticky top-0 z-50 backdrop-blur-xl bg-[#0B0C10]/85 border-b border-white/10 px-4 sm:px-8 py-3.5",
+      "left": "Custom SVG Logo of El Krustaceo Kaskarudo with flame / spatula crown emblem and warm gold typography",
+      "center": "Links: Menú, Reseñas, Historia, Ubicación with hover:text-[#F59E0B] transitions",
+      "right": "Primary CTA button [Pedir Ahora 🍔] pointing to wa.me/527767677546 with testid 'nav-order-whatsapp-btn'",
+      "mobile": "Responsive mobile menu drawer with backdrop blur and direct WhatsApp CTA"
+    },
+    "2_hero_section": {
+      "component": "Hero.js",
+      "features": [
+        "Kinetic signature headline with on-load stagger animation",
+        "Micro social proof pill: ⭐⭐⭐⭐⭐ 5.0 en Google | +4 años sirviendo en Huauchinango",
+        "H1: 'Las hamburguesas que conquistaron Huauchinango, directo a tu mesa o hasta tu auto.'",
+        "Sensory subtitle: 'Carne jugosa, ingredientes frescos y el sazón que nos respalda desde hace 5 años. Abiertos todos los días hasta las 12:00 a.m. para matar el antojo nocturno.'",
+        "CTAs: Primary [📲 Pedir a Domicilio (WhatsApp)] with glow + Secondary outlined [📍 Cómo Llegar (Zacamila)] with smooth anchor link",
+        "High-res Star Burger close-up with subtle parallax effect and warm ambient gold back-glow"
+      ]
+    },
+    "3_editorial_marquee": {
+      "component": "RibbonMarquee.js",
+      "style": "Subtle organic drift marquee across dark carbon band with mustard gold and slate text",
+      "items": [
+        "🔥 CARNE 100% ARTESANAL",
+        "🍔 PAN BRIOCHE SUAVE HORNEADO AL DÍA",
+        "⭐ 5.0 ESTRELLAS EN GOOGLE",
+        "⏰ ABIERTO HASTA LAS 12:00 A.M.",
+        "🚗 PEDIDOS DESDE EL AUTO EN ZACAMILA",
+        "🛵 ENTREGA A DOMICILIO RÁPIDA",
+        "📍 NAUPAN, ZACAMILA, HUAUCHINANGO"
+      ]
+    },
+    "4_convenience_bar": {
+      "component": "ConvenienceBar.js",
+      "style": "High-impact 3-card asymmetric flex/grid below hero with 1px border-white/10 and subtle hover lift",
+      "items": [
+        {
+          "icon": "Utensils",
+          "title": "🍽️ Consumo en el lugar",
+          "desc": "Ven con tus amigos o familia y disfruta recién salido de la plancha en un ambiente cálido y relajado."
+        },
+        {
+          "icon": "Car",
+          "title": "🚗 Pedidos desde el auto",
+          "desc": "¿Vas de paso por Zacamila? Pide por teléfono y te entregamos sin que bajes de tu vehículo."
+        },
+        {
+          "icon": "Bike",
+          "title": "🛵 Entrega a domicilio",
+          "desc": "Llevamos tu orden caliente hasta la puerta de tu casa en Huauchinango para matar el antojo."
+        }
+      ]
+    },
+    "5_menu_section": {
+      "component": "MenuSection.js",
+      "heading": "Nuestras Especialidades de la Casa",
+      "subtitle": "Preparadas al momento. Elige tu favorita y agrégale papas o refresco.",
+      "cards": [
+        {
+          "id": "krustacea-especial",
+          "tag": "La más pedida",
+          "tag_color": "bg-amber-500/20 text-amber-300 border-amber-500/30",
+          "name": "Krustacea Especial Doble",
+          "price": "$125 MXN",
+          "photo": "menu_burger_1",
+          "desc": "Doble carne jugosa a la plancha, queso cheddar fundido desbordante, tocino crujiente y aderezo secreto de la casa.",
+          "badge": "Incluye aderezo especial",
+          "wa_message": "¡Hola El Krustaceo Kaskarudo! Quiero pedir la Krustacea Especial Doble ($125 MXN)..."
+        },
+        {
+          "id": "monstruo-valientes",
+          "tag": "Para valientes",
+          "tag_color": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+          "name": "La Furia Kaskaruda",
+          "price": "$140 MXN",
+          "photo": "menu_burger_2",
+          "desc": "Carne premium sazonada con toque chipotle ahumado, cebolla caramelizada, doble queso y jalapeños asados al momento.",
+          "badge": "Picor y sabor legendario",
+          "wa_message": "¡Hola! Quisiera ordenar La Furia Kaskaruda ($140 MXN) para valientes..."
+        },
+        {
+          "id": "clasica-zacamila",
+          "tag": "Clásica",
+          "tag_color": "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
+          "name": "Clásica Zacamila Grill",
+          "price": "$95 MXN",
+          "photo": "menu_burger_3",
+          "desc": "Nuestra receta original de 5 años: carne de res con sazón artesanal, lechuga orejona fresca, jitomate y queso americano.",
+          "badge": "El sazón de tradición",
+          "wa_message": "¡Hola! Me gustaría pedir una Clásica Zacamila Grill ($95 MXN)..."
+        },
+        {
+          "id": "papas-kaskarudas",
+          "tag": "El complemento ideal",
+          "tag_color": "bg-yellow-500/20 text-yellow-300 border-yellow-500/30",
+          "name": "Papas Kaskarudas Doradas",
+          "price": "$55 MXN",
+          "photo": "french_fries",
+          "desc": "Papas corte artesanal extra crujientes sazonadas con sal de mar y especias secretas + dip casero de ajo y queso.",
+          "badge": "Crujientes al 100%",
+          "wa_message": "¡Hola! Quiero agregar unas Papas Kaskarudas Doradas ($55 MXN) a mi orden..."
+        }
+      ]
+    },
+    "6_social_proof_section": {
+      "component": "ReviewsSection.js",
+      "heading": "5.0 Estrellas: Lo que dicen nuestros clientes en Huauchinango",
+      "badge": "4+ Años de Tradición y Calidad 5/5 en Google",
+      "reviews": [
+        {
+          "author": "Prudencio Ayala",
+          "role": "Local Guide de Google • 5 estrellas",
+          "stars": 5,
+          "metric": "Comida: 5/5 | Servicio: 5/5",
+          "text": "Excelente atención y sabor inigualable. Todo llega en su punto, la carne súper jugosa y el pan no se deshace. ¡Recomendadísimo en Huauchinango!",
+          "verified": true
+        },
+        {
+          "author": "Hugo Aurelio Ramírez",
+          "role": "Reseña verificada en Google",
+          "stars": 5,
+          "metric": "Clientes fieles desde hace años",
+          "text": "De las mejores opciones en la zona para cenar rico y bien servido. El servicio al coche es comodísimo cuando vienes con prisa por Zacamila.",
+          "verified": true
+        },
+        {
+          "author": "David Guzmán",
+          "role": "Reseña verificada en Google",
+          "stars": 5,
+          "metric": "Ideal para pedidos grandes y reuniones",
+          "text": "Calidad garantizada incluso cuando pides para toda la familia o el equipo. Calientes, con buen tamaño y listas a la hora prometida.",
+          "verified": true
+        }
+      ],
+      "micro_cta": "¿Ya nos visitaste? Déjanos tu opinión de 5 estrellas en Google ↗"
+    },
+    "7_story_section": {
+      "component": "StorySection.js",
+      "title": "Más que hamburguesas, 5 años siendo tu parada obligada en Zacamila",
+      "copy": "En El Krustaceo Kaskarudo creemos que una buena hamburguesa no necesita rodeos: pan suave, carne con sabor real y un servicio donde te sientes como en casa. Llevamos casi cinco años perfeccionando nuestra receta en Huauchinango para ser ese lugar confiable al que siempre quieres volver, ya sea para cenar temprano o para salvar la noche antes de la medianoche.",
+      "image": "night_facade_grill",
+      "stats": [
+        { "number": "5+", "label": "Años perfeccionando el sabor" },
+        { "number": "12 AM", "label": "Abiertos todos los días" },
+        { "number": "5.0 ★", "label": "Calificación perfecta en Google" }
+      ]
+    },
+    "8_location_and_footer": {
+      "component": "FooterLocation.js",
+      "title": "¿Listo para ordenar? Te esperamos hoy mismo",
+      "address": "Naupan, Zacamila, 73178 Huauchinango, Pue.",
+      "hours": "Abierto hoy hasta las 12:00 a.m. (Lunes a Domingo)",
+      "phone": "776 767 7546",
+      "phone_international": "+527767677546",
+      "whatsapp_link": "https://wa.me/527767677546?text=¡Hola%20Krustaceo%20Kaskarudo!%20Vi%20su%20página%20web%20y%20me%20gustaría%20hacer%20un%20pedido...",
+      "google_maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3744.1738722254336!2d-98.0583769!3d20.1748237!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d06b5a37f54921%3A0xb3a82df31bfe66aa!2sZacamila%2C%20Huauchinango%2C%20Pue.!5e0!3m2!1ses-419!2smx!4v1710000000000!5m2!1ses-419!2smx",
+      "google_maps_route_link": "https://maps.google.com/?q=Naupan,+Zacamila,+73178+Huauchinango,+Puebla",
+      "action_buttons": [
+        { "text": "📲 Hacer Pedido por WhatsApp", "type": "primary", "testid": "footer-whatsapp-btn" },
+        { "text": "📞 Llamar al Local (776 767 7546)", "type": "secondary", "href": "tel:7767677546", "testid": "footer-call-btn" },
+        { "text": "🗺️ Abrir ruta en Google Maps", "type": "outline", "testid": "footer-maps-route-btn" }
+      ]
+    },
+    "9_floating_whatsapp": {
+      "component": "FloatingWhatsApp.js",
+      "style": "fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white px-4 py-3 rounded-full shadow-[0_10px_30px_rgba(37,211,102,0.4)] transition-transform hover:scale-105 active:scale-95 font-bold text-sm sm:text-base",
+      "text": "Pide aquí 🍔",
+      "prefilled_message": "¡Hola Krustaceo Kaskarudo! Vi su página web y me gustaría hacer un pedido...",
+      "testid": "floating-whatsapp-btn"
+    }
+  },
+  "interactive_flows": {
+    "quick_order_modal": {
+      "description": "Clicking order on any menu item or header opens an optional quick customizer sheet or sends direct to WhatsApp with customized item details, sides (papas, refresco) and delivery mode selection (Lugar, Auto, Domicilio)."
+    },
+    "smooth_scrolling": {
+      "library": "lenis or native smooth-scroll with framer-motion stagger",
+      "behavior": "Momentum feel on scroll, sticky glass header stays readable"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build the complete application in React (.js files) inside /app/frontend/src/.",
+    "Do NOT use TypeScript (.tsx). Use standard modern JavaScript (.js / .jsx).",
+    "Keep the aesthetic strictly dark carbon (#0B0C10) with appetizing mustard yellow (#F59E0B) and vibrant crimson red (#E11D48) accents.",
+    "Never make header or cards transparent without solid/scrim backdrop blur. Ensure 100% legibility of white and gold text.",
+    "Include all phone and WhatsApp triggers with real Mexican format phone: 776 767 7546 (International: +527767677546).",
+    "All interactive elements must include data-testid attributes for automated testing.",
+    "Implement the floating green WhatsApp pill at bottom right, fixed and always accessible on mobile and desktop.",
+    "Include Google review cards with verified badges and 5-star ratings exactly as specified.",
+    "Provide interactive order modal / customizer so users can choose Papas/Refresco before jumping to WhatsApp."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not center-align the whole app (.App { text-align: center }). Use deliberate asymmetry and left-aligned editorial hierarchy.",
+    "Use generous spacing (py-16, py-24, gap-8) to give an Awwwards-worthy feel.",
+    "Avoid AI assistant emojis like 🤖 or 🧠; use authentic foodie & tactical icons from lucide-react (Flame, Utensils, Star, Phone, MapPin, Clock, Car, Bike).",
+    "Add interactive micro-states: hover scale, tap scale, glowing borders with 1px border-white/10 and gold accent highlights."
+  ]
+}
