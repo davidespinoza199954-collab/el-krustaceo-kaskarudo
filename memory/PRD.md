@@ -36,7 +36,7 @@ Hamburguesería en Huauchinango, Pue. (Zacamila) sin sitio web. Se requiere una 
 - Capturas: hero desktop, menú, reseñas, footer, móvil superior (copy + CTAs en primer viewport).
 
 ## Pendientes / Backlog
-- P0: Reemplazar fotos IA por fotos reales del local (usuario las subirá); corregir precios reales del menú.
+- P0: Reemplazar las 5 fotos IA restantes (Doble, Clásica, Ahumada, Papas, fachada historia) por fotos reales cuando el cliente las suba; corregir precios reales del menú. 3 fotos reales ya integradas (hero con mural, plancha panes de colores, empaques para llevar).
 - P1: Agregar la URL en el perfil de Google Business (acción externa del dueño).
 - P1: Enlace real de "Déjanos tu opinión" (link directo de reseña de Google cuando exista).
 - P2: Panel simple para editar menú/horarios, horario dinámico por día.

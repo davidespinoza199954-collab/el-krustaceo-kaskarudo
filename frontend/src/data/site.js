@@ -24,13 +24,13 @@ export const scrollToId = (id) => {
 };
 
 export const IMAGES = {
-  hero: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/da477e54b53124395e30bfd7871d69576247513d28654deeec3d314db52e684e.jpeg",
-  especial: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/f70bec93c2a241a7211f91aacc78e1efcf3af1984f9cc7718253ca2c6a20b9b6.jpeg",
+  hero: "https://customer-assets-4nw71qhi.emergentagent.net/job_burgers-huauchinango--08gjspn7/artifacts/b040abaca8d0c997_image.png",
+  especial: "https://customer-assets-4nw71qhi.emergentagent.net/job_burgers-huauchinango--08gjspn7/artifacts/d710e353b4acfdb0_image.png",
   doble: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/8a904122c05edf95c88ace2f4713c686fae2a6d3f946061f2c0fe1a82d01cd05.jpeg",
   clasica: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/89264fc55956da0a1934c6a33623ae2b391a6c384cc13ab5f1aedba26d6555f9.jpeg",
   ahumada: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/450ad4d4f60564de3ebcfe8bdfcfa3cc8be4e287b2b6c8f8db1605d651ca979b.jpeg",
   papas: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/d729e5090697c5c5607ff74a392a7f64db6e082d951be223019cbd904de5181d.jpeg",
-  paquete: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/a6602ab4fcf66bc0239a937aa55447fac5228b4a1e9ae0b9a6e87a47fb0c81f9.jpeg",
+  paquete: "https://customer-assets-4nw71qhi.emergentagent.net/job_burgers-huauchinango--08gjspn7/artifacts/b5baae0ec93c7a0d_image.png",
   fachada: "https://static.prod-images.emergentagent.com/jobs/f812459e-accf-4b29-9b66-99e5bbcf73ac/images/5d2f76ef6fb51e311fb9f2ccfaed065039f3926506f48e017fcba39dcf664989.jpeg"
 };
 
